@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generación Atleta – Info para familias</title>
+<meta name="claude:search" content="Página interactiva para familias sobre un taller de verano para jóvenes atletas. Se recorre como pantallas completas que cambian al hacer scroll, con tarjetas que se dan vuelta para ver de dónde sale cada contenido, una biblioteca de libros de referencia y botones para inscribirse o consultar por WhatsApp. Fondo azul oscuro con verde y stickers de un tigre.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Brand";src:url(Oswald-BoldItalic.ttf) format("truetype");font-weight:700}
+:root{color-scheme:dark;--bg:#071426;--ink:#fff;--soft:rgba(255,255,255,.72);--line:rgba(255,255,255,.16);--g:#17BF78;--sky:#9FC8FE;--card:#0E2140}
+*{box-sizing:border-box;min-width:0}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Brand,Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;line-height:.92;margin:0}
+.scr{min-height:100svh;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;justify-content:center;padding:72px 44px 56px 22px;overflow:hidden}
+.in{max-width:720px;margin:0 auto;width:100%}
+.k{font-size:13px;font-weight:700;color:var(--g);margin-bottom:12px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.on .rv{opacity:1;transform:none}.on .d1{transition-delay:.12s}.on .d2{transition-delay:.24s}.on .d3{transition-delay:.36s}.on .d4{transition-delay:.48s}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.b1{background:var(--g);color:#071426}.b2{background:transparent;color:#fff;border:2px solid var(--line)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--g);z-index:30}
+#dots{position:fixed;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:30}
+#dots button{width:28px;height:28px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+#dots button span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:all .3s}
+#dots button.act span{background:var(--g);height:22px;border-radius:6px}
+</style>
+<div id="bar"></div>
+<nav id="dots" aria-label="Pantallas"></nav>
+
+<style>
+#s1{background:radial-gradient(120% 80% at 80% 10%,#123a5f 0%,var(--bg) 60%)}
+#s1 h1{font-size:clamp(58px,15.5vw,170px);line-height:.84}
+#s1 h1 span{color:var(--g);display:block}
+.tig{position:absolute;right:30px;top:26px;width:min(30vw,240px);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-4deg)}}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
+.strip div{padding:12px 0 12px 12px;border-left:1px solid var(--line)}.strip div:first-child{border-left:0;padding-left:0}
+.strip small{display:block;font-size:12px;color:var(--soft)}.strip b{font-size:15px}
+.down{margin-top:28px;display:flex;flex-direction:column;gap:10px}
+.arrow{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--soft);animation:nud 1.8s ease-in-out infinite;text-align:center}
+@keyframes nud{50%{transform:translate(-50%,8px)}}
+</style>
+<section class="scr" id="s1" data-n="Inicio">
+  <img class="tig rv" src="cool.png" alt="Tigre con anteojos, mascota del taller">
+  <div class="in">
+    <div class="k rv">Taller de verano 2027 · Coghlan Club</div>
+    <h1 class="rv d1">Generación <span>Atleta</span></h1>
+    <p class="rv d2" style="font-size:19px;color:var(--soft);max-width:520px;margin:22px 0 0">Siete semanas para que tu hijo o hija aprenda a entrenar, a cuidarse y a organizar su tiempo entre la escuela, el club y su vida.</p>
+    <div class="strip rv d3"><div><small>Fechas</small><b>4 ene – 19 feb</b></div><div><small>Días</small><b>Lun · Mié · Vie</b></div><div><small>Horario</small><b>14 a 15:30</b></div></div>
+    <div class="down rv d4"><a class="btn b1" href="#s2">Descubrí el taller ↓</a><a class="btn b2" href="#s9">Inscripción y valores</a></div>
+  </div>
+  <div class="arrow" aria-hidden="true">Deslizá</div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 16px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:none;color:#fff;font:700 14px Inter,sans-serif;cursor:pointer}
+.tabs button.act{background:var(--g);border-color:var(--g);color:#071426}
+.panel{background:var(--card);border-radius:24px;padding:26px 26px 110px;min-height:230px;position:relative;overflow:hidden}
+.panel h3{font-size:34px;margin-bottom:12px}
+.panel p{color:var(--soft);margin:0;max-width:480px}
+.panel img{position:absolute;right:-16px;bottom:-16px;width:130px;opacity:.95}
+.pop{animation:pop .45s ease}@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+</style>
+<section class="scr" id="s2" data-n="Para qué">
+  <div class="in">
+    <div class="k rv">Para qué</div>
+    <h2 class="rv d1" style="font-size:clamp(46px,11vw,76px)">Entrenar bien también se aprende</h2>
+    <p class="rv d2" style="color:var(--soft);margin:16px 0 0">Para preadolescentes y adolescentes que hacen deporte en un club. Tocá cada eje.</p>
+    <div class="tabs rv d3" role="tablist" id="tabs"></div>
+    <div class="panel rv d4" id="panel" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 44px 14px 22px;margin:22px -44px 0 -22px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.fl{flex:0 0 min(82vw,340px);height:400px;scroll-snap-align:center;perspective:1200px}
+.fi{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.fl.flip .fi{transform:rotateY(180deg)}
+.fa{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;padding:24px;display:flex;flex-direction:column}
+.front{background:var(--card)}
+.back{background:var(--sky);color:#071426;transform:rotateY(180deg)}
+.front .n{font-family:Brand,sans-serif;font-size:56px;color:var(--g);line-height:1}
+.front h3{font-size:31px;margin:14px 0 10px;line-height:.98}
+.front p{color:var(--soft);margin:0;font-size:15px}
+.back b{font-size:13px}.back p{margin:8px 0 0;font-size:15px;line-height:1.5}
+.fl button{margin-top:auto;min-height:46px;border-radius:999px;border:0;font:800 14px Inter,sans-serif;cursor:pointer}
+.front button{background:#fff;color:#071426}.back button{background:#071426;color:#fff}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.nav2 button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:none;color:#fff;font-size:20px;cursor:pointer}
+.nav2 small{color:var(--soft)}
+</style>
+<section class="scr" id="s3" data-n="Charlas">
+  <div class="in">
+    <div class="k rv">Las charlas</div>
+    <h2 class="rv d1" style="font-size:clamp(46px,11vw,76px)">8 temas que cambian cómo entrenan</h2>
+    <p class="rv d2" style="color:var(--soft);margin:14px 0 0">Deslizá las tarjetas. Dalas vuelta para ver de dónde sale cada contenido.</p>
+    <div class="car rv d3" id="car"></div>
+    <div class="nav2 rv d4"><button id="prev" aria-label="Anterior">←</button><small id="cnt">1 / 8</small><button id="next" aria-label="Siguiente">→</button></div>
+  </div>
+</section>
+
+<style>
+#s4{background:var(--g);color:#071426;text-align:center}
+#s4 .big{font-family:Brand,sans-serif;font-size:clamp(130px,40vw,260px);line-height:.85}
+#s4 p{max-width:520px;margin:16px auto 0;font-size:19px;font-weight:600}
+#s4 small{display:block;margin-top:18px;font-size:13px;opacity:.8}
+#s4 img{width:150px;margin:0 auto 10px;display:block}
+</style>
+<section class="scr" id="s4" data-n="Un dato">
+  <div class="in">
+    <img class="rv" src="relax.png" alt="Tigre durmiendo tranquilo">
+    <div class="k rv d1" style="color:#071426">Un dato para charlar en casa</div>
+    <div class="big rv d2"><span id="num">0</span>x</div>
+    <p class="rv d3">más riesgo de lesión tienen los atletas adolescentes que duermen menos de 8 horas por noche.</p>
+    <small class="rv d4">Estudio con 112 atletas de 12 a 18 años (Milewski et al., 2014). Por eso en el taller hablamos de sueño y recuperación.</small>
+  </div>
+</section>
+
+<style>
+.shelf{display:flex;gap:8px;align-items:flex-end;height:230px;margin-top:26px;border-bottom:6px solid var(--line);padding:0 4px}
+.bk{flex:1;border:0;border-radius:8px 8px 2px 2px;cursor:pointer;color:#071426;font:700 12px Inter,sans-serif;writing-mode:vertical-rl;transform:rotate(180deg);padding:12px 6px;text-align:left;transition:transform .3s,filter .3s}
+.bk.act{transform:rotate(180deg) translateY(16px);filter:brightness(1.1)}
+.info{background:var(--card);border-radius:24px;padding:22px;margin-top:18px;min-height:150px}
+.info h3{font-size:26px;margin-bottom:6px;line-height:1}
+.info small{color:var(--sky);font-weight:700}
+.info p{color:var(--soft);margin:8px 0 0;font-size:15px}
+</style>
+<section class="scr" id="s5" data-n="De dónde sale">
+  <div class="in">
+    <div class="k rv">De dónde sale la información</div>
+    <h2 class="rv d1" style="font-size:clamp(44px,10vw,72px)">Nada es inventado: la base es la ciencia</h2>
+    <p class="rv d2" style="color:var(--soft);margin:14px 0 0">Tocá cada libro de la biblioteca del taller.</p>
+    <div class="shelf rv d3" id="shelf"></div>
+    <div class="info rv d4 pop" id="info" aria-live="polite"></div>
+    <p class="rv d4" style="color:var(--soft);font-size:14px;margin:14px 0 0">También seguimos los consensos de la NSCA, el Comité Olímpico Internacional, la OMS y la Academia Americana de Medicina del Sueño.</p>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+.box{background:var(--card);border-radius:24px;padding:24px;position:relative;overflow:hidden}
+.box h3{font-size:30px;margin-bottom:10px;line-height:1}
+.box p{color:var(--soft);margin:0}
+.box img{width:96px;float:right;margin:-6px -6px 6px 10px}
+</style>
+<section class="scr" id="s6" data-n="Familias">
+  <div class="in">
+    <div class="k rv">Más allá del gimnasio</div>
+    <h2 class="rv d1" style="font-size:clamp(44px,10vw,72px)">Las familias y los referentes, adentro</h2>
+    <div class="two">
+      <div class="box rv d2"><img src="sonrisa.png" alt="Tigre sonriendo"><h3>Charlas con las familias</h3><p>Al inicio, a mitad y al cierre. Lo que se aprende en el gym tiene que seguir en casa: un acompañamiento sin presión se asocia a más disfrute y continuidad en el deporte.</p></div>
+      <div class="box rv d3"><img src="bandera.png" alt="Tigre con bandera"><h3>Experiencias reales</h3><p>Charlas con jugadores y jugadoras de selección que cuentan su día a día, y salidas a lugares donde se entrena y compite en serio. Aprender de alguien que admiran hace todo más concreto.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#s7 .who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:24px}
+#s7 .who img{width:120px}
+#s7 ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+#s7 li{background:var(--card);border-radius:16px;padding:14px 16px;font-weight:600}
+#s7 li b{color:var(--g)}
+</style>
+<section class="scr" id="s7" data-n="El profe">
+  <div class="in">
+    <div class="k rv">Quién los acompaña</div>
+    <div class="who rv d1"><img src="garra.png" alt="Garra de tigre"><h2 style="font-size:clamp(48px,12vw,80px)">El profe Carlos</h2></div>
+    <ul>
+      <li class="rv d2"><b>Profesor de Educación Física</b>, recibido en el Instituto Romero Brest.</li>
+      <li class="rv d3"><b>Preparación física de Los Gauchos</b>, la Selección Argentina de Béisbol.</li>
+      <li class="rv d4"><b>Ex jugador de la selección:</b> sabe lo que es combinar deporte, estudio y vida.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#s9{background:radial-gradient(120% 80% at 20% 0%,#123a5f 0%,var(--bg) 60%)}
+.dl{margin-top:22px;border-top:1px solid var(--line)}
+.dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dl span{color:var(--soft)}.dl b{text-align:right}
+.ctas{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+#copied{font-size:13px;color:var(--g);text-align:center;min-height:20px}
+</style>
+<section class="scr" id="s9" data-n="Inscripción">
+  <div class="in">
+    <div class="k rv">Inscripción</div>
+    <h2 class="rv d1" style="font-size:clamp(50px,13vw,90px)">Sumate a la <span style="color:var(--g)">Generación</span></h2>
+    <div class="dl rv d2">
+      <div><span>Dónde</span><b>Coghlan Club · Washington 2558</b></div>
+      <div><span>Cuándo</span><b>4/1 al 19/2 · Lun, mié y vie · 14 a 15:30</b></div>
+      <div><span>Edades</span><b>A confirmar</b></div>
+      <div><span>Cupo</span><b>Lugares limitados</b></div>
+      <div><span>Valor</span><b>$195.000 · o 2 pagos de $97.500</b></div>
+    </div>
+    <div class="ctas rv d3">
+      <a class="btn b1" href="inscripcion/">Completar la ficha de inscripción</a>
+      <a class="btn b2" href="https://wa.me/5491173721016?text=Hola!%20Quiero%20info%20sobre%20Generaci%C3%B3n%20Atleta">WhatsApp · 11 7372-1016</a>
+      <button class="btn b2" id="share" type="button">Copiar link para otra familia</button>
+      <div id="copied" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const ejes=[
+ {t:"El gym para su deporte",h:"El gimnasio al servicio de su deporte",p:"Ejercicios pensados para su edad y estímulos correctos para cada deporte, siempre supervisados por un profesional.",i:"cool.png"},
+ {t:"Hábitos",h:"Hábitos que sostienen al atleta",p:"Escuela, club, alimentación, sueño y recuperación: el entrenamiento solo no alcanza.",i:"relax.png"},
+ {t:"Su tiempo",h:"Organizar su tiempo",p:"Que el deporte, el estudio y su vida personal convivan sin pelearse. Aprender a organizarse los protege del abandono.",i:"sonrisa.png"}];
+const charlas=[
+ {h:"¿Qué tiene que hacer un adolescente en el gym?",p:"Cómo se eligen y desarrollan los ejercicios para su edad.",s:"Consenso internacional sobre fuerza en jóvenes (Lloyd et al., 2014) y modelo de desarrollo físico juvenil (Lloyd y Oliver, 2012). Libro principal, caps. 6 y 7."},
+ {h:"No todos los deportes se entrenan igual",p:"Estímulos correctos para el deporte correcto.",s:"Consenso del Comité Olímpico Internacional (Bergeron et al., 2015) y especialización temprana (DiFiori et al., 2014). Libro principal, caps. 10 y 11."},
+ {h:"Escuela, facu y club: ¿cómo llegar a todo?",p:"Hábitos en la etapa escolar y universitaria.",s:"Directrices de la OMS sobre actividad física (2020) y doble carrera deporte y estudio (Stambulova y Wylleman, 2019)."},
+ {h:"Lo que pasa en el club también se entrena",p:"Descansos, entrada en calor y diálogo con el entrenador.",s:"Lesiones por sobreuso y agotamiento (DiFiori et al., 2014). Libro principal, cap. 16."},
+ {h:"El gym no compite con tu deporte: lo potencia",p:"Deporte y gimnasio como plan de evolución.",s:"Posición de la NSCA sobre desarrollo atlético a largo plazo (Lloyd et al., 2016) y etapas de Balyi, Way y Higgs (2013)."},
+ {h:"¿Qué come un atleta en el recreo?",p:"Alimentación en la escuela, con las familias.",s:"Posición de Sports Dietitians Australia (Desbrow et al., 2014) y Guías Alimentarias para la Población Argentina (2016)."},
+ {h:"Dormir menos de 8 horas: 1,7 veces más riesgo",p:"El buen dormir y su influencia en el deporte.",s:"Academia Americana de Medicina del Sueño (Paruthi et al., 2016) y estudio con 112 atletas (Milewski et al., 2014)."},
+ {h:"Los profesionales se recuperan. ¿Y vos?",p:"La recuperación como nueva tendencia en el deporte.",s:"Consenso sobre recuperación y rendimiento (Kellmann et al., 2018) y el libro de Kellmann y Beckmann (2018)."}];
+const libros=[
+ {c:"#17BF78",t:"Strength and Conditioning for Young Athletes",a:"Lloyd y Oliver · 2019",p:"El libro principal del taller. Reúne la evidencia sobre fuerza, técnica, velocidad, nutrición y prevención de lesiones en jóvenes."},
+ {c:"#9FC8FE",t:"Long-Term Athlete Development",a:"Balyi, Way y Higgs · 2013",p:"El modelo de desarrollo del atleta a largo plazo: por qué no conviene especializarse demasiado temprano."},
+ {c:"#FFFFFF",t:"Youth Strength Training",a:"Faigenbaum y Westcott · 2009",p:"Programas de fuerza seguros para chicos de 7 a 18 años, pensados según la edad."},
+ {c:"#F5D06A",t:"Sport, Recovery, and Performance",a:"Kellmann y Beckmann · 2018",p:"Recuperación, sobreentrenamiento y sueño: cómo se recuperan los atletas."},
+ {c:"#FF8A7A",t:"Social Learning Theory",a:"Bandura · 1977",p:"Aprendemos observando a quienes admiramos. Es la base de las charlas con jugadores de selección."}];
+const $=s=>document.querySelector(s);
+// tabs
+const tabs=$("#tabs"),panel=$("#panel");
+tabs.innerHTML=ejes.map((e,i)=>`<button role="tab" data-i="${i}">${e.t}</button>`).join("");
+const showTab=i=>{tabs.querySelectorAll("button").forEach((b,j)=>{b.classList.toggle("act",i==j);b.setAttribute("aria-selected",i==j)});const e=ejes[i];panel.innerHTML=`<div class="pop"><h3>${e.h}</h3><p>${e.p}</p></div><img src="${e.i}" alt="">`};
+tabs.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)showTab(+b.dataset.i)});showTab(0);
+// carousel
+const car=$("#car");
+car.innerHTML=charlas.map((c,i)=>`<div class="fl"><div class="fi"><div class="fa front"><div class="n">${String(i+1).padStart(2,"0")}</div><h3>${c.h}</h3><p>${c.p}</p><button type="button">¿De dónde sale?</button></div><div class="fa back"><b>DE DÓNDE SALE</b><p>${c.s}</p><button type="button">Volver</button></div></div></div>`).join("");
+car.addEventListener("click",ev=>{if(ev.target.tagName=="BUTTON")ev.target.closest(".fl").classList.toggle("flip")});
+const cards=[...car.children];let cur=0;
+const go=d=>{cur=Math.max(0,Math.min(cards.length-1,cur+d));cards[cur].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})};
+$("#prev").onclick=()=>go(-1);$("#next").onclick=()=>go(1);
+car.addEventListener("scroll",()=>{const r=car.getBoundingClientRect(),m=r.left+r.width/2;let best=0,bd=1e9;cards.forEach((c,i)=>{const b=c.getBoundingClientRect(),d=Math.abs(b.left+b.width/2-m);if(d<bd){bd=d;best=i}});cur=best;$("#cnt").textContent=`${best+1} / ${cards.length}`},{passive:true});
+car.addEventListener("keydown",e=>{if(e.key=="ArrowRight")go(1);if(e.key=="ArrowLeft")go(-1)});
+// shelf
+const shelf=$("#shelf"),info=$("#info");
+shelf.innerHTML=libros.map((l,i)=>`<button class="bk" style="background:${l.c};height:${[100,88,80,92,74][i]}%" data-i="${i}">${l.a.split(" ·")[0]}</button>`).join("");
+const showBook=i=>{shelf.querySelectorAll(".bk").forEach((b,j)=>b.classList.toggle("act",i==j));const l=libros[i];info.classList.remove("pop");void info.offsetWidth;info.classList.add("pop");info.innerHTML=`<small>${l.a}</small><h3>${l.t}</h3><p>${l.p}</p>`};
+shelf.addEventListener("click",ev=>{const b=ev.target.closest(".bk");if(b)showBook(+b.dataset.i)});showBook(0);
+// screens, dots, reveal, counter
+const scr=[...document.querySelectorAll(".scr")],dots=$("#dots");
+dots.innerHTML=scr.map((s,i)=>`<button aria-label="${s.dataset.n}" data-i="${i}"><span></span></button>`).join("");
+dots.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)scr[+b.dataset.i].scrollIntoView({behavior:"smooth"})});
+let counted=false;
+const count=()=>{if(counted)return;counted=true;const el=$("#num"),t0=performance.now(),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;if(reduce){el.textContent="1,7";return}const step=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=(1.7*k).toFixed(1).replace(".",",");if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");const i=scr.indexOf(e.target);dots.querySelectorAll("button").forEach((b,j)=>b.classList.toggle("act",i==j));if(e.target.id=="s4")count()}}),{threshold:.45});
+scr.forEach(s=>io.observe(s));
+const bar=$("#bar");addEventListener("scroll",()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+// copy link
+$("#share").onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split("#")[0]);$("#copied").textContent="Link copiado. Pegalo en el grupo de WhatsApp."}catch(e){$("#copied").textContent="Copiá el link desde la barra del navegador."}};
+}
+</script>
+</body>
+</html>
